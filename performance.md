@@ -33,3 +33,8 @@ Try to keep them to a minimum in hot code paths.
 # Polymorphic vs Monomorphic Call sites
 
 Calling `fn()` may be fast or slow depending whether the `fn` variable is polymorphic (changes over time) or monomorphic (always the same). The difference can be 4x in speed. Monomorphic sites can be inlined, where as polymorphic sites prevent inline and may even cause de-optimization of your code. In general stic to classes with instance method, and avoid polymorphism for code sensitive paths such as change-detection and dependency injection.
+
+
+# Named argument
+
+Named arguments are slower than positional arguments because they require creation of intermediary object. In addition this object creates GC pressure. For internal hot code paths we should stay away from named arguments. We should reserved named arguments for external user facing API (or non hot code path code only).
