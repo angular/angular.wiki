@@ -38,3 +38,20 @@ Calling `fn()` may be fast or slow depending whether the `fn` variable is polymo
 # Named argument
 
 Named arguments are slower than positional arguments because they require creation of intermediary object. In addition this object creates GC pressure. For internal hot code paths we should stay away from named arguments. We should reserved named arguments for external user facing API (or non hot code path code only).
+
+# Default arguments
+
+```
+instantiateDirectives(lightDomAppInjector:Injector = null)
+``` 
+
+gets transpiled into:
+
+```
+instantiateDirectives: function() {
+  var lightDomAppInjector = arguments[0] !== (void 0) ? arguments[0] : null;
+  ...
+}
+```
+
+This prevents Chrome from optimizing the method and shows up in the CPU profile as non optimized method with the mark "Not optimized: Optimized too many times".
