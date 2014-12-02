@@ -1,6 +1,3 @@
-**Controller**
-> Directive class is known as Controller. 
-
 **Compiler**
 > Angular Service which converts a Template into ProtoView. The compilation process involves looking for Directives in the Template by matching the directive selectors.
 
@@ -17,13 +14,13 @@
 > A generic concept by which Angular attaches behavior to HTML. There are three kinds: Component, Decorator and Template.
 
 **ElementInjector**
-> A specialized injector which knows how to instantiate Directive Controllers. Unlike application Injector the ElementInjector understands the DOM structure and can inject ancestors, parents, children, and descendants directive controllers.
+> A specialized injector which knows how to instantiate Directives. Unlike application Injector the ElementInjector understands the DOM structure and can inject ancestors, parents, children, and descendants directives.
 
 **Injector (application)**
 > An application level injector which can assemble services through Dependency Injection.
 
 **Model**
-> A generic concept of the source of data binding. A model can be a Controller, Service, or any other object. An object becomes a Model if we it is used in Template for data-binding.
+> A generic concept of the source of data binding. A model can be a Directive, Service, or any other object. An object becomes a Model if we it is used in Template for data-binding.
 
 **Proto***
 > Proto* (short for prototype) prefix is a set of factories which are efficient at creating the said type. (ie ProtoView for View)
