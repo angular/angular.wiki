@@ -1,11 +1,17 @@
+**Controller**
+> Directive class is known as Controller. 
+
 **Component**
 > A directive which has associated Shadow DOM. The Shadow DOM will contain a private View. Components can configure application Injector.
 
 **Decorator**
-> A directive which can add behavior to DOM ELement. Any number of Decorators can be on a DOM element. Decorators can not introduce new references, Views or configure application injector.
+> A directive which can add behavior to DOM Element. Any number of Decorators can be on a DOM element. Decorators can not introduce new references, Views or configure application injector.
 
 **Directive**
 > A generic concept by which Angular attaches behavior to HTML. There are three kinds: Component, Decorator and Template.
+
+**Injector (application)**
+> An application level injector which can assemble services through Dependency Injection.
 
 **Proto***
 > Proto* (short for prototype) prefix is a set of factories which are efficient at creating the said type. (ie ProtoView for View)
@@ -15,6 +21,9 @@
 
 **ProtoViewPort**
 > Is an internal structure which is efficient for creating ViewPort instances.
+
+**Service**
+> Any class which is available from application Injector.
 
 **Template (directive)**
 > A Directive which controls the insertion of child Views into ViewPort. Only one Template directive per element.
