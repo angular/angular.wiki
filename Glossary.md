@@ -1,5 +1,5 @@
 **Compiler**
-> Angular Service which converts a Template into ProtoView. The compilation process involves looking for Directives in the Template by matching the directive selectors.
+> Angular Service which converts a Template into a ProtoView. The compilation process involves looking for Directives in the Template by matching the directive selectors.
 
 **Component**
 > A directive which has associated Shadow DOM. The Shadow DOM will contain a private View. Components can configure application Injector.
@@ -20,7 +20,7 @@
 > A specialized injector which knows how to instantiate Directives. Unlike ComponentInjector the ElementInjector understands the DOM structure and can inject ancestors, parents, children, and descendants directives.
 
 **Model**
-> A generic concept of the source of data binding. A model can be a Directive, Service, or any other object. An object becomes a Model if we it is used in Template for data-binding.
+> A generic concept of the source of data binding. A model can be a Directive, Service, or any other object. An object becomes a Model if it is used in a Template for data-binding.
 
 **Proto***
 > Proto* (short for prototype) prefix is a set of factories which are efficient at creating the said type. (ie ProtoView for View)
