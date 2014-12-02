@@ -1,0 +1,29 @@
+**Component**
+> A directive which has associated Shadow DOM. The Shadow DOM will contain a private View. Components can configure application Injector.
+
+**Decorator**
+> A directive which can add behavior to DOM ELement. Any number of Decorators can be on a DOM element. Decorators can not introduce new references, Views or configure application injector.
+
+**Directive**
+> A generic concept by which Angular attaches behavior to HTML. There are three kinds: Component, Decorator and Template.
+
+**Proto***
+> Proto* (short for prototype) prefix is a set of factories which are efficient at creating the said type. (ie ProtoView for View)
+
+**ProtoView**
+> Is an internal structure which is efficient for creating View instances.
+
+**ProtoViewPort**
+> Is an internal structure which is efficient for creating ViewPort instances.
+
+**Template (directive)**
+> A Directive which controls the insertion of child Views into ViewPort. Only one Template directive per element.
+
+**Template (html)**
+> Input to the HTML Compiler which converts the template into a set of ProtoViews.
+
+**View**
+> Is a block of DOM elements which can not change structurally. (Views can only change properties on the DOM elements). Views can have ViewPorts where child Views can be added. Adding / removing Views is the only way in Angular to change the DOM structurally. An Angular application is a tree of Views.
+
+**ViewPort**
+> Is a location where other Views can be attached.
