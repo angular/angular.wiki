@@ -7,6 +7,9 @@
 **Component**
 > A directive which has associated Shadow DOM. The Shadow DOM will contain a private View. Components can configure application Injector.
 
+**Change Detection**
+> A process by which Angular detects changes so that they can be reflected to the View.
+
 **Decorator**
 > A directive which can add behavior to DOM Element. Any number of Decorators can be on a DOM element. Decorators can not introduce new references, Views or configure application injector.
 
@@ -18,6 +21,9 @@
 
 **Injector (application)**
 > An application level injector which can assemble services through Dependency Injection.
+
+**Model**
+> A generic concept of the source of data binding. A model can be a Controller, Service, or any other object. An object becomes a Model if we it is used in Template for data-binding.
 
 **Proto***
 > Proto* (short for prototype) prefix is a set of factories which are efficient at creating the said type. (ie ProtoView for View)
