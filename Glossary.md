@@ -1,6 +1,9 @@
 **Controller**
 > Directive class is known as Controller. 
 
+**Compiler**
+> Angular Service which converts a Template into ProtoView. The compilation process involves looking for Directives in the Template by matching the directive selectors.
+
 **Component**
 > A directive which has associated Shadow DOM. The Shadow DOM will contain a private View. Components can configure application Injector.
 
@@ -9,6 +12,9 @@
 
 **Directive**
 > A generic concept by which Angular attaches behavior to HTML. There are three kinds: Component, Decorator and Template.
+
+**ElementInjector**
+> A specialized injector which knows how to instantiate Directive Controllers. Unlike application Injector the ElementInjector understands the DOM structure and can inject ancestors, parents, children, and descendants directive controllers.
 
 **Injector (application)**
 > An application level injector which can assemble services through Dependency Injection.
