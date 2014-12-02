@@ -7,6 +7,9 @@
 **Change Detection**
 > A process by which Angular detects changes so that they can be reflected to the View.
 
+**ComponentInjector**
+> An component level injector which can assemble services through Dependency Injection.
+
 **Decorator**
 > A directive which can add behavior to DOM Element. Any number of Decorators can be on a DOM element. Decorators can not introduce new references, Views or configure application injector.
 
@@ -14,10 +17,7 @@
 > A generic concept by which Angular attaches behavior to HTML. There are three kinds: Component, Decorator and Template.
 
 **ElementInjector**
-> A specialized injector which knows how to instantiate Directives. Unlike application Injector the ElementInjector understands the DOM structure and can inject ancestors, parents, children, and descendants directives.
-
-**Injector (application)**
-> An application level injector which can assemble services through Dependency Injection.
+> A specialized injector which knows how to instantiate Directives. Unlike ComponentInjector the ElementInjector understands the DOM structure and can inject ancestors, parents, children, and descendants directives.
 
 **Model**
 > A generic concept of the source of data binding. A model can be a Directive, Service, or any other object. An object becomes a Model if we it is used in Template for data-binding.
