@@ -55,3 +55,7 @@ instantiateDirectives: function() {
 ```
 
 This prevents Chrome from optimizing the method and shows up in the CPU profile as non optimized method with the mark "Not optimized: Optimized too many times".
+
+# DOM.childNodes
+
+Use `node.firstChild` and `node.nextSibling` over `node.childNodes` to iterate over children of the DOM. http://jsperf.com/nextsibling-vs-childnodes
