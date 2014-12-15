@@ -17,7 +17,7 @@ The component is instantiated by the [[Dependency Injection|guide/DI]] framework
 
 **NOTE:** The below syntax is in AtScript, but there are equivalent ES5, ES6, TypeScript, CoffeeScript and Dart syntaxes. Angular2 has no preference to which language should be used by the developer.
 
-```
+```js
 // ES6 imports 
 import {bootstrap, Component, Decorator, TemplateConfig} from 'angular';
 
@@ -41,7 +41,7 @@ Hello {{greeter}}!
 ```
 
 Here is an associated `index.html` used to bootstrap the application.
-```
+```html
 <!doctype html>
 <html>
   <title>Hello World</title>
