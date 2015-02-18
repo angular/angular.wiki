@@ -37,7 +37,7 @@ class Greeter {
 
 Here is an associated `greeter.html` template:
 ```
-Hello {{greeter}}!
+Hello {{name}}!
 ```
 
 Here is an associated `index.html` used to bootstrap the application.
