@@ -32,7 +32,7 @@ Try to keep them to a minimum in hot code paths.
 
 # Polymorphic vs Monomorphic Call sites
 
-Calling `fn()` may be fast or slow depending whether the `fn` variable is polymorphic (changes over time) or monomorphic (always the same). The difference can be 4x in speed. Monomorphic sites can be inlined, where as polymorphic sites prevent inline and may even cause de-optimization of your code. In general stic to classes with instance method, and avoid polymorphism for code sensitive paths such as change-detection and dependency injection.
+Calling `fn()` may be fast or slow depending whether the `fn` variable is polymorphic (changes over time) or monomorphic (always the same). The difference can be 4x in speed. Monomorphic sites can be inlined, where as polymorphic sites prevent inline and may even cause de-optimization of your code. In general stick to classes with instance method, and avoid polymorphism for code sensitive paths such as change-detection and dependency injection.
 
 
 # Named argument
