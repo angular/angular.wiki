@@ -34,6 +34,19 @@ You can now run `pub serve` or `pub build` to see the transformer in action. In 
 
 See the [Design Doc][] for details.
 
+# Debugging & Filing Issues
+
+## Transformer debug parameters:
+You can add these parameters alongside `entry_points` and `reflection_entry_points` in your `pubspec.yaml` file.
+
+- `mirror_mode`, defaults to `none`.
+    - `debug`: Allow reflective access, but log a message if it is used
+    - `none`: Deny reflective access, `throw` if it is used
+    - `verbose`: Allow reflective access, log a stack trace if it is used
+- `init_reflector`, boolean, defaults to `true`. Whether to create calls to our generated `initReflector` code.
+
+Using `mirror_mode: debug` or `verbose` allows you to run your application with reflective access but see where it is used. When filing a bug against the transformer relating to missing static registration code, it helps to include the information printed by `mirror_mode: verbose`.
+
 [Assets and Transformers]: https://www.dartlang.org/tools/pub/assets-and-transformers.html
 [dart:mirrors]: https://www.dartlang.org/articles/reflection-with-mirrors/
 [Design Doc]: https://docs.google.com/document/d/1Oe7m96QnOrilxpH1B5o9G_PnfBGovhH-n_o7RU6LYII/edit#heading=h.8kxtxfm4leo6
