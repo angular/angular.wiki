@@ -10,15 +10,21 @@ See [Assets and Transformers][] for general information on transformers.
 
 ## Setup
 
+### Your project's pubspec
 1. Declare in your `pubspec.yaml` file that your application uses the `angular2` transformer
 2. Provide the transformer with one or more `entry_points`
-3. (Optional) Provide the transformer with one or more `reflection_entry_points`
+3. (Optional Steps)
+    1. Provide one or more `reflection_entry_points`
+    2. Provide one or more `custom_annotations`
 
+#### entry_points
 `entry_points` are the file(s) where you call Angular 2's `bootstrap` method.
 
+#### reflection_entry_points
 `reflection_entry_points` are the file(s) where you create your `ReflectionCapabilities`. See `examples/src/hello_world` for an example. If you create `ReflectionCapabilities` in the same file where you call `bootstrap`, this information can be omitted.
 
-`custom_annotations` are custom classes that you define which extend the built in angular annotation classes (such as `@Component`). In order for the transformer to discover these you must list them in your transformer, below is an example:
+#### custom_annotations
+`custom_annotations` are custom classes that you define which extend the built in Angular annotation classes (such as `@Component` and `@Injectable`). In order for the transformer to discover these you must list them in your transformer, below is an example:
 
 ```dart
 transformers:
