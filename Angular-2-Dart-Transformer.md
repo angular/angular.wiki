@@ -39,6 +39,12 @@ transformers:
 
 If you depend on `@Injectable` objects defined in other packages, those packages must also declare that they use the `angular2` transformer. Note that all Angular 2 `Directive`s are `@Injectable` objects.
 
+Omitting the transformer in your dependencies results in errors like the following when running transformed code:
+
+```error
+Cannot find reflection information on <@Injectable Type>
+```
+
 Your dependencies do not need to declare any `entry_points` or `reflection_entry_points`.
 
 ## Running pub
@@ -52,6 +58,12 @@ You can now run `pub serve` or `pub build` to see the transformer in action. In 
 See the [Design Doc][] for details.
 
 # Debugging & Filing Issues
+
+## Troubleshooting
+
+### "Cannot find reflection information on &lt;Type&gt;" errors in transformed output
+
+See [Dependencies](#Dependencies)
 
 ## Transformer debug parameters:
 You can add these parameters alongside `entry_points` and `reflection_entry_points` in your `pubspec.yaml` file.
