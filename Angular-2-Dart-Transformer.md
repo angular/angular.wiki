@@ -23,6 +23,9 @@ See [Assets and Transformers][] for general information on transformers.
 #### reflection_entry_points
 `reflection_entry_points` are the file(s) where you create your `ReflectionCapabilities`. See `examples/src/hello_world` for an example. If you create `ReflectionCapabilities` in the same file where you call `bootstrap`, this information can be omitted.
 
+#### generate_change_detectors
+This allows you to specify whether change detectors are generated for your `Component`s. Change detectors offer better performance but are still young and may cause issues. Set this to `false` to always use `DynamicChangeDetector`s.
+
 #### custom_annotations
 `custom_annotations` are custom classes that you define which extend the built in Angular annotation classes (such as `@Component` and `@Injectable`). In order for the transformer to discover these you must list them in your transformer, below is an example:
 
