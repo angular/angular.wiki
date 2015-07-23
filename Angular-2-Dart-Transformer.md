@@ -79,6 +79,29 @@ You can add these parameters alongside `entry_points` and `reflection_entry_poin
 
 Using `mirror_mode: debug` or `verbose` allows you to run your application with reflective access but see where it is used. When filing a bug against the transformer relating to missing static registration code, it helps to include the information printed by `mirror_mode: verbose`.
 
+
+# Known Limitations
+
+## Directive aliases
+
+Directive aliases allow you to give a name to a list of directives that are commonly used together. For example:
+```dart
+const formDirectives = const [NgControlName, NgControlGroup, ...];
+```
+
+Then, they can be used where the list of directives was expected:
+```dart
+@View(...
+    directives: const [ formDirectives, NgFor ])
+class MyComponent {}
+```
+
+The Dart transformer supports a restricted syntax for directive aliases:
+  * The value must be a const list. This is because the value will be used within annotations, so they must always be const.
+  * They must be defined as a top-level const variable. In particular, static fields are not supported.
+  * All entries in the list must be un-prefixed type literals. Support for prefixes is possible, but not implemented (see [issue #3232][issue3232]).
+
 [Assets and Transformers]: https://www.dartlang.org/tools/pub/assets-and-transformers.html
 [dart:mirrors]: https://www.dartlang.org/articles/reflection-with-mirrors/
 [Design Doc]: https://docs.google.com/document/d/1Oe7m96QnOrilxpH1B5o9G_PnfBGovhH-n_o7RU6LYII/edit#heading=h.8kxtxfm4leo6
+[issue3232]:https://github.com/angular/angular/issues/3232
