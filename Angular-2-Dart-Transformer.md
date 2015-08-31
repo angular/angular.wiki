@@ -35,12 +35,7 @@ transformers:
 #### Advanced transformer parameters
 
 ##### reflection_entry_points
-This is only necessary in *rare* cases where:
-
-1. Your application explicitly assigns a value to `reflector.reflectionCapabilities`.
-2. This assignment occurs in a file that is not in your list of `entry_points`.
-
-In this case, `reflection_entry_points` are the file(s) where the assignment occurs.
+This parameter is now deprecated and will be removed soon&trade;.
 
 ##### generate_change_detectors (default: `true`)
 This allows you to specify whether change detectors are generated for your `Component`s. Change detectors offer better performance but are still young and may cause issues. Set this to `false` to always use `DynamicChangeDetector`s.
