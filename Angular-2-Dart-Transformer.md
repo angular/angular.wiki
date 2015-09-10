@@ -106,7 +106,15 @@ The Dart transformer supports a restricted syntax for directive aliases:
   * They must be defined as a top-level const variable. In particular, static fields are not supported.
   * All entries in the list must be un-prefixed type literals. Support for prefixes is possible, but not implemented (see [issue #3232][issue3232]).
 
+# The Code
+
+* The code for the transformer currently resides in [modules_dart/transform][code location].
+* Each phase of the transformer has its own subdirectory in `lib/src/transform`.
+  * The exception is [EmptyNgDepsRemover][], which is defined alongside `directive_linker`.
+
 [Assets and Transformers]: https://www.dartlang.org/tools/pub/assets-and-transformers.html
 [dart:mirrors]: https://www.dartlang.org/articles/reflection-with-mirrors/
 [Design Doc]: https://docs.google.com/document/d/1Oe7m96QnOrilxpH1B5o9G_PnfBGovhH-n_o7RU6LYII/edit#heading=h.8kxtxfm4leo6
 [issue3232]:https://github.com/angular/angular/issues/3232
+[code location]: https://github.com/angular/angular/tree/master/modules_dart/transform
+[EmptyNgDepsRemover]: https://github.com/angular/angular/blob/master/modules_dart/transform/lib/src/transform/directive_linker/transformer.dart
