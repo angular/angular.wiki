@@ -1,4 +1,4 @@
-Welcome to the angular wiki!!
+Welcome to the angular wiki!
 
 - [[performance]]
 - [[Glossary]]
