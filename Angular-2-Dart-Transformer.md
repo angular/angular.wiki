@@ -20,6 +20,36 @@ See [Assets and Transformers][] for general information on transformers.
 ##### entry_points
 `entry_points` are the file(s) where you call Angular 2's `bootstrap` method.
 
+Due to the way these files are processed, you should pass `bootstrap` the `Type` literal of your root `Component`. Indirection will likely cause the transformer to generate incorrect code.
+
+Good:
+```
+helper.dart:
+void setup() {
+ // Some initialization
+}
+
+entry_point.dart:
+main() {
+  setup();
+  bootstrap(MyComponent);
+}
+```
+
+Bad:
+```
+helper.dart:
+void setupThenBootstrap(Type t) {
+  // Some initialization
+  bootstrap(t);
+}
+
+entry_point.dart:
+main() {
+  setupThenBootstrap(MyComponent);
+}
+```
+
 ##### custom_annotations
 `custom_annotations` are custom classes that you define which extend the built in Angular annotation classes (such as `@Component` and `@Injectable`). In order for the transformer to discover these you must list them in your transformer, below is an example:
 
