@@ -22,30 +22,48 @@ See [Assets and Transformers][] for general information on transformers.
 
 Due to the way these files are processed, you should pass `bootstrap` the `Type` literal of your root `Component`. Indirection will likely cause the transformer to generate incorrect code.
 
-Good:
-```
+**Good:**
+
 helper.dart:
+```dart
 void setup() {
  // Some initialization
 }
+```
 
 entry_point.dart:
-main() {
+```dart
+void main() {
   setup();
   bootstrap(MyComponent);
 }
 ```
 
-Bad:
+*or*
+
+entry_point.dart:
+```dart
+@AngularEntrypoint()
+void main() {
+  group('Test an angular component in compiled mode', () {
+    ...
+  });
+}
 ```
+
+**Bad:**
+
 helper.dart:
+```dart
 void setupThenBootstrap(Type t) {
   // Some initialization
   bootstrap(t);
 }
+```
 
 entry_point.dart:
-main() {
+```dart
+void main() {
   setupThenBootstrap(MyComponent);
 }
 ```
