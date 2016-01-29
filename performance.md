@@ -13,7 +13,7 @@ For this reason we are collecting common constructs which we know do not perform
 * Change Detection: `WatchGroup`, `Record`
 * View creation: `View`, `ViewFactory`, `DirectiveInjector`
 
-**NOTE**: If your code is not perf sensitive, than by all means go and use these constructs. Readability and maintainability is an important criteria for most of the code. But when every microsecond counts stick to these techniques. 
+**NOTE**: If your code is not perf sensitive, then by all means go and use these constructs. Readability and maintainability is an important criteria for most of the code. But when every microsecond counts, stick to these techniques. 
 
 
 # `.forEach()`
