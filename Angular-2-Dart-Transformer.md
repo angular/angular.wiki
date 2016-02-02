@@ -119,6 +119,22 @@ See the [Design Doc][] for details.
 
 See [Dependencies](#Dependencies)
 
+### Lifecycle Hooks are not being called
+
+You must explicitly declare that your class `implements` lifecycle interfaces for the corresponding lifecycle hooks to be called, **even if your class extends another class and does not override the lifecycle method**!
+
+```dart
+class BaseClass implements OnInit {
+  @override ngOnInit() => doImportantSetup();
+}
+
+class MyClass extends BaseClass /* Oh noes! Does not implement OnInit */ {
+  // BaseClass#ngOnInit is never called!
+}
+```
+
+See https://github.com/angular/angular/issues/6781 for discussion.
+
 ## Transformer debug parameters:
 You can add these parameters alongside `entry_points` in your `pubspec.yaml` file.
 
