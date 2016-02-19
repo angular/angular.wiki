@@ -19,7 +19,11 @@ It extracts information about classes marked `@Injectable()`, `@Directive()`, an
 
 ### Parameters
 
-* TODO(kegluneq): Finish this.
+* [custom_annotations](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#custom_annotations)
+* [format_code](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#format_code-default-false)
+* [platform_directives](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#platform_directives)
+* [platform_pipes](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#platform_pipes)
+* [reflect_properties_as_attributes](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#reflect_properties_as_attributes-default-false)
 
 ### Usage Example
 ```yaml
@@ -41,7 +45,8 @@ The transformer rewrites imports, rewrites `bootstrap` calls, and processes `@An
 
 * $include, $exclude ([docs][]): Use these built-in parameters to process only files in your package which define entry points
 * <del>entry_points</del>: **Do not** use the `entry_points` parameter -- use the built-in (and much more performant) `$include` and `$exclude` parameters instead
-* TODO(kegluneq): Finish this.
+* [init_reflector](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#transformer-debug-parameters)
+* [mirror_mode](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#transformer-debug-parameters)
 
 ### Usage Example
 ```yaml
