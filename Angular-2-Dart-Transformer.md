@@ -80,6 +80,57 @@ transformers:
         superClass: Component # The class that this class extends.
 ```
 
+##### platform_directives
+A list of `Directive`s which are considered to be present in every `Component`'s list of dependencies. That is, any `Component` in the package may use any `Directive`s in the list without explicitly declaring it.
+
+The format of this parameter should be
+```yaml
+package:<package>/path/to/library#symbol_to_use
+```
+
+Example:
+
+in the package named "my_directives", lib/common_directives.dart contains:
+```dart
+...
+const commonDirectives = const [CommonDirective1, CommonDirective2];
+...
+```
+
+In your pubspec.yaml for package "my_app", you declare:
+```yaml
+angular2:
+    platform_directives: 'package:my_directives/common_directives.dart#commonDirectives'
+```
+
+Now all `Component`s in the package "my_app" will behave as if they declared `CommonDirective1` and `CommonDirective2` as dependencies in their `directives` lists.
+
+
+##### platform_pipes
+A list of `Pipe`s which are considered to be present in every `Component`'s list of dependencies. That is, any `Component` in the package may use any `Pipe`s in the list without explicitly declaring it.
+
+The format of this parameter should be
+```yaml
+package:<package>/path/to/library#symbol_to_use
+```
+
+Example:
+
+in the package named "my_pipes", lib/common_pipes.dart contains:
+```dart
+...
+const commonPipes = const [CommonPipe1, CommonPipe2];
+...
+```
+
+In your pubspec.yaml for package "my_app", you declare:
+```yaml
+angular2:
+    platform_pipes: 'package:my_pipes/common_pipes.dart#commonPipes'
+```
+
+Now all `Component`s in the package "my_app" will behave as if they declared `CommonPipe1` and `CommonPipe2` as dependencies in their `pipes` lists.
+
 #### Advanced transformer parameters
 These generally do not need to be modified.
 
