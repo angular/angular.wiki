@@ -13,7 +13,7 @@ See [Assets and Transformers][] for general information on transformers.
 ## Codegen
 
 ### Function
-The `codegen` transformer should be declared in all packages that define `@Injectable()`, `@Directive()`, or `@Component()`s and packages that expose entry points of your application.
+The `codegen` transformer should be declared in all packages that define `@Injectable()`, `@Directive()`, or `@Component()`s, packages that expose entry points of your application, and packages containing CSS files used by your Angular 2 `@Component()`s.
 
 It extracts information about classes marked `@Injectable()`, `@Directive()`, and `@Component()` in libraries and generates code to allow an app to run without the need for reflective access.
 
