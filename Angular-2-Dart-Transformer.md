@@ -91,7 +91,7 @@ Whether the change detection code should echo property values as attributes on D
 
 ### Dependencies
 
-If you depend on `@Injectable` objects defined in other packages, those packages must also declare that they use the `angular2` transformer. Note that all Angular 2 `Directive`s are `@Injectable` objects.
+If you depend on `@Injectable` objects defined in other packages, those packages must also declare that they use the `angular2` transformer (or the targeted [`codegen` transformer][]). All Angular 2 `@Directive`s and `@Component`s are `@Injectable` objects.
 
 Omitting the transformer in your dependencies results in errors like the following when running transformed code:
 
@@ -105,7 +105,7 @@ Your dependencies do not need to declare any `entry_points`.
 
 You can now run `pub serve` or `pub build` to see the transformer in action. In short, it will:
 
-* Create `.ng_deps.dart` files defining `initReflector` methods
+* Create `.ng_template.dart` files defining `initReflector` methods
 * Remove the framework's use of `dart:mirrors`
 * Inject code to call the generated `initReflector` methods
 
@@ -178,3 +178,4 @@ The Dart transformer supports a restricted syntax for directive aliases:
 [Design Doc]: https://docs.google.com/document/d/1Oe7m96QnOrilxpH1B5o9G_PnfBGovhH-n_o7RU6LYII/edit#heading=h.8kxtxfm4leo6
 [issue3232]:https://github.com/angular/angular/issues/3232
 [code location]: https://github.com/angular/angular/tree/master/modules_dart/transform
+[`codegen` transformer]: https://github.com/angular/angular/wiki/Advanced-Transformer-Configuration#codegen
