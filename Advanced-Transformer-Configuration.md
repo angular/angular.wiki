@@ -13,9 +13,18 @@ See [Assets and Transformers][] for general information on transformers.
 ## Codegen
 
 ### Function
-The `codegen` transformer should be declared in all packages that define `@Injectable()`, `@Directive()`, or `@Component()`s, packages that expose entry points of your application, and packages containing CSS files used by your Angular 2 `@Component()`s.
+Most packages that declare angular2 as a dependency should declare the `codegen` transformer.
+
+The `codegen` transformer should be used in any package that meets one of these criteria:
+* Defines an `@Injectable()`, `@Directive()`, or `@Component()`-annotated classes
+* Exposes entry points of your application
+* Contains CSS files used by your Angular 2 `@Component()`s.
 
 It extracts information about classes marked `@Injectable()`, `@Directive()`, and `@Component()` in libraries and generates code to allow an app to run without the need for reflective access.
+
+Packages intended for consumption by Angular 2 apps, for example by defining `@Injectable()` services, should declare only this transformer. This assumes that the package does not make use of deferred loading - a package using deferred imports should also declare the `deferred_rewriter` transformer.
+
+Angular 2 processes itself using only the `codegen` transformer (see its [pubspec.yaml][]).
 
 ### Parameters
 
@@ -108,5 +117,6 @@ transformers:
 
 [Angular 2 Dart Transformer]: https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer
 [Assets and Transformers]: https://www.dartlang.org/tools/pub/assets-and-transformers.html
+[pubspec.yaml]: https://github.com/angular/angular/blob/master/modules/angular2/pubspec.yaml
 [docs]: https://www.dartlang.org/tools/pub/assets-and-transformers.html#exclude-assets
 [deferred imports]: https://www.dartlang.org/docs/dart-up-and-running/ch02.html#libraries-and-visibility
