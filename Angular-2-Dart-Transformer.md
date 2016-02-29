@@ -184,7 +184,7 @@ class MyClass extends BaseClass /* Oh noes! Does not implement OnInit */ {
 }
 ```
 
-See https://github.com/angular/angular/issues/6781 for discussion.
+See [this doc](https://docs.google.com/document/d/1Xqsaj2N9BADsuKCfooJsNBNUxm2BU0wiKkzBHirnezs/edit?usp=sharing) and https://github.com/angular/angular/issues/6781 for discussion.
 
 ## Transformer debug parameters:
 You can add these parameters alongside `entry_points` in your `pubspec.yaml` file.
