@@ -23,6 +23,7 @@ The Angular 2 transformer processes all .dart and .css files in your app to gene
 * [platform_directives](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#platform_directives)
 * [platform_pipes](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#platform_pipes)
 * [reflect_properties_as_attributes](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#reflect_properties_as_attributes-default-false)
+* [resolved_identifiers](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#resolved_identifiers)
 
 ### Usage Example
 ```yaml
