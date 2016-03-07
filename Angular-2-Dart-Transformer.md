@@ -68,6 +68,10 @@ void main() {
 }
 ```
 
+##### resolved_identifiers
+
+**TODO(vsavkin)**
+
 ##### custom_annotations
 `custom_annotations` are custom classes that you define which extend the built in Angular annotation classes (such as `@Component` and `@Injectable`). In order for the transformer to discover these you must list them in your transformer, below is an example:
 
