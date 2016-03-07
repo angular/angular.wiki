@@ -33,6 +33,7 @@ Angular 2 processes itself using only the `codegen` transformer (see its [pubspe
 * [platform_directives](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#platform_directives)
 * [platform_pipes](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#platform_pipes)
 * [reflect_properties_as_attributes](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#reflect_properties_as_attributes-default-false)
+* [resolved_identifiers](https://github.com/angular/angular/wiki/Angular-2-Dart-Transformer#resolved_identifiers)
 
 ### Usage Example
 ```yaml
