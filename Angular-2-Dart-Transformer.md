@@ -70,7 +70,25 @@ void main() {
 
 ##### resolved_identifiers
 
-**TODO(vsavkin)**
+The new Angular 2 template compiler generates dependency injection code. This means that all the identifiers used in DI have to be collected by the Angular 2 transformer. As a result, the libraries containing these identifiers have to be transformed by the Angular 2 transformer. So if you see
+
+```
+Missing identifier "SomeClass" needed by "SomeComponent" from metadata map.
+```
+
+just enable the Angular 2 transformer for the library that contains SomeClass, and the issue will be fixed.
+
+Currently, the following types of libraries are not transformed:
+- core libraries (e.g., dart:html)
+- libraries generated using protobufs
+
+To be able to use symbols from these libraries you need to configure `resolved_identifiers`, as follows:
+
+```
+- angular2:
+  resolved_identifiers:
+    Window: 'dart:html'
+```
 
 ##### custom_annotations
 `custom_annotations` are custom classes that you define which extend the built in Angular annotation classes (such as `@Component` and `@Injectable`). In order for the transformer to discover these you must list them in your transformer, below is an example:
