@@ -190,7 +190,7 @@ See the [Design Doc][] for details.
 
 ### "Cannot find reflection information on &lt;Type&gt;" errors in transformed output
 
-See [Dependencies](#Dependencies)
+See [Dependencies](#dependencies)
 
 ### Lifecycle Hooks are not being called
 
