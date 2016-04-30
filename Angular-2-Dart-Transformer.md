@@ -82,7 +82,7 @@ Currently, the following types of libraries are not transformed:
 - core libraries (e.g., dart:html)
 - libraries generated using protobufs
 
-To be able to use symbols from these libraries you need to configure `resolved_identifiers`, as follows:
+To be able to use symbols from these libraries, list identifier/asset pairs after the `resolved_identifiers` transformer option. For example:
 
 ```
 - angular2:
