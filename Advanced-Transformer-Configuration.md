@@ -1,3 +1,5 @@
+This document refers to code in https://github.com/angular/angular/pull/7140, which is not yet merged into the master branch at the time of this writing.
+
 # Summary
 
 This page describes how to use the recommended "targeted" Angular 2 Dart transformers. These transformers avoid unnecessary file processing, leading to faster build & serve times for large apps. The alternative is the single "simple" Angular 2 Dart transformer.
